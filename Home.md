@@ -24,10 +24,10 @@ The purpose of a Maker Day is to introduce people to the Maker Movement, focusin
 
 This wiki is divided into various sections:
 
-1. How to [[organise]] and run a maker day before, during and after the event
+1. How to [[organise]] and run a maker day before, during and after the event. #TODO  Fix Link
 
 2. General guidelines for groups who want to set up a [[table]] and showcase their organisation or projects
 
-3. Specific advice about various hands on [[activities]]
+3. Specific advice about various hands on [Hands-On-Activities]  #TODO  Fix Link
 
 4. Material to support [[presentations]]
