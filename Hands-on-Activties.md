@@ -4,7 +4,7 @@ Don't forget health and safety issues!
 
 ## Soldering
 
-## Programming With the [Raspberry Pi]
+## Programming With the [[Raspberry Pi]]
 
 ## Making robots
 
