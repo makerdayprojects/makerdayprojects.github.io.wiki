@@ -14,11 +14,13 @@ The purpose of a Maker Day is to introduce people to the Maker Movement, focusin
 
 * Provide a show case for local maker communities, members and their projects
 
-The objectives of a maker day can include
+## What are the objectives of a maker day?
 
 * Outreach and education to the community
 
 * Recruitment of new members for local clubs and spaces.
+
+## Enough! What have you got that is useful?
 
 This wiki is divided into various sections:
 
