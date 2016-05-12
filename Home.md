@@ -28,6 +28,6 @@ This wiki is divided into various sections:
 
 2. General guidelines for groups who want to set up a [[table]] and showcase their organisation or projects
 
-3. Specific advice about various hands on [[activities|Hands-on-Activties]]  #TODO  Fix Link
+3. Specific advice about various hands on [[activities|Hands-on-Activties]]
 
 4. Material to support [[presentations]]
