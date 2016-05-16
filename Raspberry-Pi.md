@@ -19,3 +19,15 @@ on the Raspberry Pi foundation website
 * Make sure the keyboard and locale are configured correctly (configure a single SD card and then clone it.
 
 * Have spare SD cards already set up
+
+* Keep it simple, Have people all doing the same project
+
+* Have an info sheet with names of local suppliers and some suggestions on what to do next. #TODO Create a template
+
+## Possible projects
+
+*  [Wac A Block](https://github.com/raspberrypilearning/minecraft-whac-a-block-game).
+    Assumes kids can use Minecraft witha keyboard which is not always true.
+*  [Make Music in Sonic Pi](https://www.raspberrypi.org/learning/getting-started-with-sonic-pi/worksheet/). NB Will needs headphones
+*  #TODO Add more
+
