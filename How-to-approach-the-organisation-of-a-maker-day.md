@@ -12,4 +12,7 @@
 
 # Bump Out
 
-......
+# Handy Checklists and templates
+
+  * [[Budget spreadsheet]]
+  * [[What to say in the welcome speech]]
