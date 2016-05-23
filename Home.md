@@ -31,3 +31,5 @@ This wiki is divided into various sections:
 3. Specific advice about various hands on [[activities|Hands-on-Activties]]
 
 4. Material to support [[presentations]]
+
+5. [[Technical Tips and Tricks|SetupNotes]] for setup
