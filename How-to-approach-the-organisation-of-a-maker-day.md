@@ -14,5 +14,5 @@
 
 # Handy Checklists and templates
 
-  * [[Budget spreadsheet]]
+  * [[Example Budget spreadsheet]]
   * [[What to say in the welcome speech]]
