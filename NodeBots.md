@@ -15,4 +15,4 @@ Resources:
 * Robotnik (used for a blockly interface to NodeBots): http://github.com/makenai/robotnik (best branch is my current one though - http://github.com/ajfisher/robotnik branch componentEnhancement)
 
 
-NB You will need a robot platform to run Nodebots. E.g. SimpleBot
+NB You will need a robot platform to run Nodebots. E.g. [[Simple Bot]]
