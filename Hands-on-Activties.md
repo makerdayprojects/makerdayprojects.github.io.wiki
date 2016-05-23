@@ -2,10 +2,20 @@ A great way to generate interest is to provide some hands on mini projects that 
 
 Don't forget health and safety issues!
 
-## Soldering
+## [[Soldering]]
 
-## Programming With the [[Raspberry Pi]]
+## Programming
+
+  * With the [[Raspberry Pi]]
+  * [[Python]] on any laptop
 
 ## Making robots
 
-## Flying drones
+  * [[Simple Bot]]
+
+## Drones
+  * [[Flying Drones]]
+
+## Single Board Computer
+
+  * [[Arduino]]
