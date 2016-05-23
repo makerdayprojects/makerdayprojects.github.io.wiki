@@ -12,6 +12,7 @@ Don't forget health and safety issues!
 ## Making robots
 
   * [[Simple Bot]]
+  * [[NodeBots]]
 
 ## Drones
   * [[Flying Drones]]
