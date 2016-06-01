@@ -1,6 +1,6 @@
 #Hack, Tips and Tricks to help you set up Maker Projects
 
-## Setting up a Raspberry Pi without a screen or keybaord
+## Setting up a Raspberry Pi without a screen or keyboard
 
 1. Setting up a Pi Zero without a screen a keyboard [here](http://blog.gbaman.info/?p=791)
 
