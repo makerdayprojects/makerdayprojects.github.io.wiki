@@ -42,9 +42,9 @@ on the Raspberry Pi foundation website
 to access a cloud storage account. Processed as follows:
 
 1. Create an account on box.com using a web browser. NB You cannot use 2FA with WebDav
-2. On the Pi install the webdav file system `sudo apt-get install -y  davfs2`. When asked \"Should unprivileged users be allowed to mount WebDAV resources?\" say yes
-3. Edit the file `/etc/fsatb` and add a line similar to `https://dav.box.com/dav  /home/pi/Box davfs user,noauto,uid=$USER,file_mode=600,dir_mode=700 0 1` (substitute the correct username for `pi`
-4. Create a new file `~/.davfs2/secrets` that contains a line like `https://dav.box.com/dav usere@mail boxpassword`.
+2. On the Pi install the webdav file system `sudo apt-get install -y  davfs2`. When asked "Should unprivileged users be allowed to mount WebDAV resources?" say yes
+3. Edit the file `/etc/fsatb` and add a line similar to `https://dav.box.com/dav  /home/pi/Box davfs user,noauto,uid=$USER,file_mode=600,dir_mode=700 0 1` (substitute the correct username for `pi`)
+4. Create a new file `~/.davfs2/secrets` that contains a line like `https://dav.box.com/dav usere@mail boxpassword`
 5. `chmod 0600 ~/.davfs2/secrets`
 6. Log out and log back into the Pi
-7. 'You can then mount your storage using "mount ~/Box"
+7. You can then mount your storage using `mount ~/Box`
