@@ -24,6 +24,8 @@ on the Raspberry Pi foundation website
 
 * Have an info sheet with names of local suppliers and some suggestions on what to do next. #TODO Create a template
 
+* Use a http://box.com account to create cloud storage on the Pi (see below)
+
 ## Possible projects
 
 *  [Wac A Block](https://github.com/raspberrypilearning/minecraft-whac-a-block-game).
@@ -31,3 +33,18 @@ on the Raspberry Pi foundation website
 *  [Make Music in Sonic Pi](https://www.raspberrypi.org/learning/getting-started-with-sonic-pi/worksheet/). NB Will needs headphones
 *  #TODO Add more
 
+
+## Handy Things
+
+### Use Cloud Storage on the Pi
+
+[Box.com](https://app.box.com) supports [WebDav](https://en.wikipedia.org/wiki/WebDAV). This allows a Pi
+to access a cloud storage account. Processed as follows:
+
+1. Create an account on box.com using a web browser. NB You cannot use 2FA with WebDav
+2. On the Pi install the webdav file system `sudo apt-get install -y  davfs2`. When asked \"Should unprivileged users be allowed to mount WebDAV resources?\" say yes
+3. Edit the file `/etc/fsatb` and add a line similar to `https://dav.box.com/dav  /home/pi/Box davfs user,noauto,uid=$USER,file_mode=600,dir_mode=700 0 1` (substitute the correct username for `pi`
+4. Create a new file `~/.davfs2/secrets` that contains a line like `https://dav.box.com/dav usere@mail boxpassword`.
+5. `chmod 0600 ~/.davfs2/secrets`
+6. Log out and log back into the Pi
+7. 'You can then mount your storage using "mount ~/Box"
