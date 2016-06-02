@@ -4,8 +4,10 @@
 
 1. Setting up a Pi Zero without a screen a keyboard [here](http://blog.gbaman.info/?p=791)
 
-2. You can do the same thing with a Raspberry Pi Model B using an Ethernet connection. You should put your workstation in “Share Internet Connection” mode and make sure you have Bonjour support (avahi on Linux)
+2. You can do the same thing with a Raspberry Pi Model B using an Ethernet connection. You should put your workstation in “Share Internet Connection” mode and make sure you have Bonjour support (avahi on Linux). When the Pi is connected and booted you can connect using a command similar to `ssh pi@raspberrypi.local`.
+
   a. You can install Bonjour on Windows as follows:
+
 > Bonjour Print Services for Windows
 
 > The newest-and-shiniest version is only available in the iTunes installer. So one option is to simply install iTunes, even if you don’t plan to use it.
