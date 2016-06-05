@@ -39,7 +39,7 @@ on the Raspberry Pi foundation website
 ### Use Cloud Storage on the Pi
 
 [Box.com](https://app.box.com) supports [WebDav](https://en.wikipedia.org/wiki/WebDAV). This allows a Pi
-to access a cloud storage account. Processed as follows:
+to access a cloud storage account. Proceed as follows:
 
 1. Create an account on box.com using a web browser. NB You cannot use 2FA with WebDav
 2. On the Pi install the webdav file system `sudo apt-get install -y  davfs2`. When asked "Should unprivileged users be allowed to mount WebDAV resources?" say yes
