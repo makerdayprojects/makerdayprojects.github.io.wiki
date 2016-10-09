@@ -1,6 +1,6 @@
 Welcome to the Maker Day Projects wiki!
 
-This wiki is a repository of useful information and suggestions about running a public maker day.
+This wiki is a repository of useful information and suggestions about running a public maker day or hacking workshop.
 
 ## What is a Maker Day?
 
@@ -20,6 +20,27 @@ The purpose of a Maker Day is to introduce people to the Maker Movement, focusin
 
 * Recruitment of new members for local clubs and spaces.
 
+## What is a hacking workshop?
+
+The purpose of hacking workshop is to teach some hacking skills at a variety of levels.
+Many workshops are provided specifically for younger coders,
+but they can be presented for any age group or skill level.
+
+Useful Resources for [[hacking workshops]]
+
+hacking workshops can be built around hardware such as Arduino or Raspberry Pi,
+however they often concentrate on software using the participants own laptops (if available)
+so that projects can continue after the workshop without buying additional kit.
+
+## What are the objectives of a hacking workshop?
+
+* Pass on specific skills and techniques by participants taking part in small projects and having subject matter
+experts available to support and mentor.
+
+* A workshop may provide access to a variety of different skills and technologies depending on the circumstances
+
+* A hacking workshop can be of any length and maker days will often include short workshops (e.g. 20m) in their format.
+
 ## Enough! What have you got that is useful?
 
 This wiki is divided into various sections:
@@ -28,7 +49,7 @@ This wiki is divided into various sections:
 
 2. General guidelines for groups who want to set up a [[table]] and showcase their organisation or projects
 
-3. Specific advice about various hands on [[activities|Hands-on-Activties]]
+3. Specific advice about various hands on [[activities|Hands-on-Activties]] for hacking workshops and maker days
 
 4. Material to support [[presentations]]
 
