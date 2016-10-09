@@ -8,6 +8,7 @@ Don't forget health and safety issues!
 
   * With the [[Raspberry Pi]]
   * [[Python]] on any laptop
+  * [[Minecraft]] (see also [[Raspberry Pi]])
 
 ## Making robots
 

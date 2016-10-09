@@ -28,14 +28,15 @@ but they can be presented for any age group or skill level.
 
 Useful Resources for [[hacking workshops]]
 
-hacking workshops can be built around hardware such as Arduino or Raspberry Pi,
+Hacking workshops can be built around hardware such as Arduino or Raspberry Pi,
 however they often concentrate on software using the participants own laptops (if available)
-so that projects can continue after the workshop without buying additional kit.
+so that projects can continue, after the workshop, without buying additional kit.
 
 ## What are the objectives of a hacking workshop?
 
-* Pass on specific skills and techniques by participants taking part in small projects and having subject matter
-experts available to support and mentor.
+* Pass on specific skills and techniques
+by participants taking part in small projects and having subject matter
+experts available to support and mentor. Mentors generally don't need deep skills.
 
 * A workshop may provide access to a variety of different skills and technologies depending on the circumstances
 
