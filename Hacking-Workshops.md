@@ -1,3 +1,5 @@
+Suggestions on activities for Coding and Hacking workshops
+
 # Introductory Hacking Activities
 
 ## Scratch Programming
