@@ -6,3 +6,7 @@
 
 ## Sonic Pi Music Programming
 
+# Intermediate Hacking Activities
+
+# Advanced Hacking Activities
+
