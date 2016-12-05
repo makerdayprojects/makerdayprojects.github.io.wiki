@@ -9,6 +9,7 @@ Don't forget health and safety issues!
   * With the [[Raspberry Pi]]
   * [[Python]] on any laptop
   * [[Minecraft]] (see also [[Raspberry Pi]])
+  * [Sonic Pi](http://sonic-pi.net/) -- NB works on Windows, Mac, Intel Linux and Raspberry Pi.
 
 ## Making robots
 
