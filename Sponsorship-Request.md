@@ -13,9 +13,10 @@ Some details about your involvement in the event, some high level objectives you
 						
 ## Detailed Objectives and Audience: (for example)
 
-●  To engage attendees about how exciting, interesting and empowering technology can be by showing various hands on exhibitions, demonstrations of drone flying etc.
-●  Provide attendees, many of whom will have limited technical skills or knowledge, an
+* To engage attendees about how exciting, interesting and empowering technology can be by showing various hands on exhibitions, demonstrations of drone flying etc.
+* Provide attendees, many of whom will have limited technical skills or knowledge, an
 idea of what an Internet of Things (IoT) device is and some practical skills in soldering and robot creation via workshops.
+
 Organisation name anticipate that most attendees will be young students and their parents or similiar adults. There should also be other attendees including teachers and older adults,
 								
 ## Sponsor Benefits (tailor to suite)
@@ -57,7 +58,7 @@ Minimal
 http://www.melbourne.vic.gov.au/arts-and-culture/events-partnerships/melbourne-knowledge-week/whats-on/featured-events/Pages/massive-community-maker-day.aspx
 
 
-https://twitter.com/knowledgemelb
-#MKW2016
-@knowledgemelb
+https://twitter.com/knowledgemelb  
+\#MKW2016  
+@knowledgemelb  
 @HackMelbourne
